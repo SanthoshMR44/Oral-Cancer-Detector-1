@@ -1,0 +1,226 @@
+I already have a fully working Flask backend project for an AI-Based Oral Cancer Detection System.
+
+IMPORTANT:
+- DO NOT modify backend logic.
+- DO NOT change prediction logic.
+- DO NOT change model loading.
+- DO NOT remove any routes.
+- Keep the trained model file (oral_cancer_model.h5) exactly as it is.
+- Keep all endpoints working exactly the same.
+
+Your job is ONLY to build a complete, modern, professional frontend using HTML templates integrated with Flask.
+
+----------------------------------------------------
+BACKEND DETAILS (ALREADY IMPLEMENTED)
+----------------------------------------------------
+
+The backend already includes:
+
+- Image upload
+- AI prediction using Keras model
+- Symptom form handling
+- PDF generation
+- Patient dashboard
+- Doctor dashboard
+- Chat system
+- Audio upload
+- Follow-up flagging
+- Login system
+- Session handling
+
+Routes like:
+- /
+- /index
+- /predict
+- /download_pdf
+- /doctor_dashboard
+- /patient_dashboard
+- /chat
+- /chat_doctor
+- /doctor_reply
+- /patient_reply
+- /upload_audio
+- /delete_record
+- /flag_follow_up
+- /unflag_follow_up
+- /logout
+
+All of these MUST remain functional.
+
+----------------------------------------------------
+YOUR TASK
+----------------------------------------------------
+
+Build a COMPLETE frontend using:
+
+- HTML (Jinja templates)
+- Bootstrap 5 (CDN)
+- Custom CSS
+- Vanilla JavaScript
+- Flask template inheritance (base.html)
+
+DO NOT convert to React.
+DO NOT build API-based frontend.
+Keep everything server-rendered using render_template().
+
+----------------------------------------------------
+PROJECT STRUCTURE REQUIRED
+----------------------------------------------------
+
+templates/
+- base.html
+- main.html (landing page)
+- index.html (screening form)
+- result.html
+- doctor_dashboard.html
+- patient_dashboard.html
+- chat.html
+- chat_doctor.html
+- login.html
+- welcome.html
+
+static/
+- css/style.css
+- js/main.js
+
+----------------------------------------------------
+DESIGN REQUIREMENTS
+----------------------------------------------------
+
+Theme:
+- Medical / Healthcare theme
+- Blue + White + Light Gray colors
+- Clean and professional
+- Soft shadows
+- Rounded cards
+- Responsive design
+- Modern typography
+
+Use:
+- Bootstrap 5 CDN
+- FontAwesome icons
+- Responsive navbar
+- Sidebar for dashboards
+
+----------------------------------------------------
+PAGE REQUIREMENTS
+----------------------------------------------------
+
+1) base.html
+- Navbar
+- Footer
+- Flash message area
+- Bootstrap CDN
+- FontAwesome CDN
+- Block content using Jinja
+
+2) Landing Page (main.html)
+- Hero section
+- About section
+- Features section
+- Start Screening button
+- Login button
+- Professional medical look
+
+3) Screening Page (index.html)
+- Image upload with preview
+- Drag & drop support
+- Symptom form fields
+- Habit checkboxes
+- Show year fields only if checkbox selected
+- Submit button with loading spinner
+- Form must POST to /predict
+
+4) Result Page (result.html)
+Display:
+- Uploaded image
+- Prediction result (Risk / Low Risk)
+- Confidence %
+- Risk badge:
+   - Red for Risk
+   - Green for Low Risk
+- Animated progress bar for confidence
+- Download PDF button
+- Back to dashboard button
+
+Use variables:
+prediction
+confidence
+image_path
+symptoms
+timestamp
+
+5) Patient Dashboard
+- Card layout
+- Show:
+   - Image
+   - Prediction
+   - Status badge
+   - Follow-up badge
+   - Download PDF button
+   - Chat button
+- Responsive grid
+
+6) Doctor Dashboard
+- Table layout
+- Show:
+   - Patient image
+   - Prediction
+   - Status
+   - Follow-up
+   - Reply button
+   - Delete button
+   - Flag follow-up button
+   - Audio playback if exists
+   - Chat button
+- Confirmation modal before delete
+
+7) Chat Pages
+- WhatsApp-style chat UI
+- Doctor messages blue
+- Patient messages gray
+- Timestamp below messages
+- Auto scroll to bottom
+- Message input field
+- Send button
+
+----------------------------------------------------
+ENHANCEMENTS REQUIRED
+----------------------------------------------------
+
+- Image preview before submit
+- Loading spinner during prediction
+- Toast notifications
+- Animated progress bars
+- Confirmation modal before deleting record
+- Smooth fade-in animations
+- Status badges:
+   - Pending (yellow)
+   - Replied (blue)
+   - Risk (red)
+   - Low Risk (green)
+
+----------------------------------------------------
+STRICT RULES
+----------------------------------------------------
+
+1. Do NOT touch AI model code.
+2. Do NOT modify prediction logic.
+3. Do NOT remove backend routes.
+4. Only improve frontend UI.
+5. Keep Flask render_template structure.
+6. Everything must run locally with Flask.
+
+----------------------------------------------------
+FINAL OUTPUT REQUIRED
+----------------------------------------------------
+
+Generate:
+
+- All HTML template files
+- style.css
+- main.js
+- Clean structured code
+- Fully working layout integrated with Flask
+
+The final result must look like a real professional AI healthcare platform while keeping backend exactly the same.
