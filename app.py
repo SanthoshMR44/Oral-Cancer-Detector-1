@@ -811,7 +811,7 @@ class MyPDF(FPDF):
         self.set_text_color(0,0,0)  # Nice blue color
         self.cell(
             0, 10,
-            "Developed under GM UNIVERSITY   Team GM Halamma",
+            "Developed under JITD",
             align='C'
         )
 
